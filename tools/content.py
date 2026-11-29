@@ -11,6 +11,7 @@ ORG_DESCRIPTION = ("MANA is an influencer and talent management agency in Melbou
 KNOWS_ABOUT = ["Talent management", "Creator management", "Influencer marketing", "Brand partnerships",
                "UGC (user-generated content)", "Instagram Reels", "Usage rights and whitelisting"]
 
+# Home cards (Anam, 29 Nov 2026): follower count + one non-analytics fact; no view stats, no "2x Converse".
 # Every official MANA profile, so Google and AI tools join them into one entity (Sarvesh prompt 18, 10 Nov 2026).
 # The LinkedIn company page stays out until it is renamed from SHEIMGMT to MANA: a mismatched name weakens the match.
 ORG_SAMEAS = ["https://www.instagram.com/manamgmt/", "https://x.com/manacreators", "https://www.youtube.com/@manacreatorstv",
@@ -74,7 +75,7 @@ CREATORS = [
         "niche": "Creative direction, green-screen and 3D",
         "job_title": "Creative director and content creator",
         "blurb": "Green-screen concept films for Converse, ASICS and Named Collective, from idea to final cut.",
-        "stats": [("40+", "Projects shipped"), ("2×", "Converse videos")],
+        "stats": [("64K", "Instagram followers"), ("40+", "Projects shipped")],
         "photo_alt": "Hugo Zbor standing in a white studio",
         "knows_about": ["Creative direction", "Green-screen video", "Motion design", "3D", "Streetwear"],
         "same_as": ["https://www.instagram.com/hugozbor/", "https://www.tiktok.com/@hugozbor", "https://hugozbor.com"],
@@ -85,7 +86,7 @@ CREATORS = [
         "niche": "Architecture, design and lifestyle",
         "job_title": "Architecture and design content creator",
         "blurb": "Architecture and design content for students, young architects and creatives aged 18 to 34.",
-        "stats": [("928K+", "Monthly views"), ("92%", "Non-follower reach")],
+        "stats": [("14K", "Instagram followers"), ("45+", "Brand partnerships")],
         "photo_alt": "Kevin Chiang building an architecture model at his desk",
         "knows_about": ["Architecture", "Design software", "Student life", "Lifestyle"],
         "same_as": ["https://www.instagram.com/kevnchiang/", "https://www.bykevinchiang.com"],
@@ -96,7 +97,7 @@ CREATORS = [
         "niche": "Life lessons, lifestyle and self-growth",
         "job_title": "Lifestyle and self-growth content creator",
         "blurb": "Cinematic, story-led reels on life lessons, student life and training.",
-        "stats": [("1.86M", "Views in 90 days"), ("81K", "Average reel views")],
+        "stats": [("23K", "Instagram followers"), ("UniMelb", "Student")],
         "photo_alt": "Preston Young checking a camera on a Melbourne street",
         "knows_about": ["Self-growth", "Lifestyle", "Student life", "Fitness"],
         "same_as": ["https://www.instagram.com/by.preston/"],
