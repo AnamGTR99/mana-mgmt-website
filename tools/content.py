@@ -107,10 +107,10 @@ HOME = {
     "title": "MANA | Influencer and talent management agency, Melbourne",
     "description": ("MANA is a Melbourne influencer and talent management agency. We represent Australian content creators "
                     "Hugo Zbor, Kevin Chiang and Preston Young and run brand partnerships end to end."),
-    "eyebrow": "Influencer and talent management · Based in Australia, working globally",
+    "eyebrow": "Hands-on talent management · Based in Australia, working globally",
     "h1": "Creators whose content gets watched, managed properly.",
     "lede_html": ("<b>MANA is an influencer and talent management agency in Melbourne, Australia</b>, "
-                  "representing Hugo Zbor, Kevin Chiang and Preston Young."),
+                  "representing Hugo Zbor, Kevin Chiang and Preston Young. We manage a few creators at a time, hands-on."),
     "trust": "Worked with Converse, ASICS, Ultrahuman, D5 Render, Chief and more.",
     "roster_h": "Our creators",
     "roster_sub": "A small roster, so every creator gets real management.",
@@ -118,8 +118,9 @@ HOME = {
     "work_sub": "Organic numbers from Instagram insights. No paid boosts.",
     "proc_h": "How it works",
     "proc_sub": "One point of contact from first email to final post.",
-    "join_h": "Creators: looking for management?",
-    "join_p": "We take on a few creators at a time and handle the brand side for them.",
+    "join_h": "Creators: looking for real management?",
+    "join_p": ("We take on a few creators at a time and run everything around the content: partnerships, positioning, "
+               "contracts and payment. You keep creating."),
     "contact_h": "Get a media kit",
     "contact_sub": "We’ll reply with the media kit, usually within a day.",
 }
@@ -188,11 +189,12 @@ FAQ = [
      "Use the form on this page or email shei@manacreators.com. We send the creator’s media kit with audience data "
      "and campaign options, and quote rates for your exact scope. We don’t publish prices."),
     ("I’m a creator. How do I join MANA?",
-     "Choose “I’m a creator looking for management” in the form with your handle and a line about your "
-     "content. We take on a few creators at a time and reply to every application."),
+     "MANA offers hands-on management to a few creators at a time. Choose “I’m a creator looking for management” in the "
+     "form with your handle and a line about your content. We reply to every application. More on the "
+     "management page: mana-mgmt.com/management."),
 ]
 
-FOOTER_BLURB = ("Talent management for content creators. Based in Melbourne, working with brands in Australia "
+FOOTER_BLURB = ("Hands-on talent management for content creators. Based in Melbourne, working with brands in Australia "
                 "and around the world.")
 
 FOOTER = [
@@ -208,12 +210,12 @@ FOOTER = [
 # media kits and closed deals. No prices. Each page opens with a plain, quotable definition.
 # ---------------------------------------------------------------------------
 
-NAV = [("/creators", "Creators"), ("/brands", "For brands"), ("/ugc-creators-australia", "UGC"), ("/about", "About")]
+NAV = [("/creators", "Creators"), ("/brands", "For brands"), ("/management", "For creators"), ("/ugc-creators-australia", "UGC"), ("/about", "About")]
 
 FOOTER = [
     ("Creators", [("All creators", "/creators"), ("Hugo Zbor", "/creators/hugo-zbor"), ("Kevin Chiang", "/creators/kevin-chiang"),
                   ("Preston Young", "/creators/preston-young")]),
-    ("MANA", [("For brands", "/brands"), ("UGC creators", "/ugc-creators-australia"), ("Managed UGC programs", "https://manacreators.com/"), ("About", "/about"), ("Get a media kit", "/#contact")]),
+    ("MANA", [("For brands", "/brands"), ("For creators: management", "/management"), ("UGC creators", "/ugc-creators-australia"), ("Managed UGC programs", "https://manacreators.com/"), ("About", "/about"), ("Get a media kit", "/#contact")]),
     ("Contact", [("Contact and details", "/contact"), ("shei@manacreators.com", "mailto:shei@manacreators.com"),
                  ("Instagram", "https://www.instagram.com/manamgmt/")]),
 ]
@@ -411,6 +413,54 @@ UGC_PAGE = {
         ("Can MANA run an ongoing UGC program for our ads?", "Yes. [MANA Creators](https://manacreators.com/) runs managed UGC "
          "programs: a pilot campaign first, then a new round of videos each month built from the best performers, with usage "
          "rights and ad codes handled. Guides for brands: [manacreators.com/guides](https://manacreators.com/guides/)."),
+    ],
+}
+
+MANAGEMENT_PAGE = {
+    # 29 Nov 2026 (Anam via GROWTH): mana-mgmt.com is the hands-on management side; manacreators.com is brands + the creator pool.
+    # Commission is per creator and confidential (Anam, 28 Nov): never publish a % here.
+    "title": "Talent management for content creators | MANA, Melbourne",
+    "description": ("Hands-on talent management for a few creators at a time: partnerships, positioning, contracts and payment, "
+                    "run by MANA in Melbourne. Apply for management."),
+    "eyebrow": "For creators · Talent management",
+    "h1": "Hands-on management, for a few creators at a time.",
+    "lede": ("MANA manages a small number of creators properly. We find and run your partnerships, sharpen what you're known for, "
+             "and help you make videos that keep your style while being what good brands want to pay for. You keep creating; "
+             "we handle the rest."),
+    "get_h": "What management covers",
+    "get": ["Partnerships found, negotiated and run for you, from the first email to the final payment",
+            "Positioning: what you're known for, and which brands fit it",
+            "Help with the content itself, so a paid video still looks and sounds like you",
+            "Contracts, usage rights, exclusivity and dates, all agreed in writing before anything is filmed",
+            "A MANA email address for brand conversations",
+            "One manager who knows your work, not a ticket queue"],
+    "fit_h": "Who it's for",
+    "fit": [("Creators with a style worth protecting", "People watch your videos to the end, and you'd rather turn a deal down than post something that isn't you."),
+            ("Creators ready for more", "You're getting brand interest and want it handled properly, priced properly and planned, not one-off."),
+            ("A few at a time", "We keep the roster small so every creator gets real attention. We reply to every application.")],
+    "steps": [("Apply", "Your handle and a line about your content, through the form below."),
+              ("We look at your work", "Your recent videos and the partnerships you've done so far."),
+              ("A call", "If it's a fit, we talk about where you want to take your content and what we'd do first."),
+              ("Terms in writing", "What we handle and how we're paid, agreed in writing before you sign anything.")],
+    "pool_h": "Want paid brand work without full management?",
+    "pool_p": ("MANA also runs [MANA Creators](https://manacreators.com/), where brands brief creators for paid videos. If that suits "
+               "you better, say so in the form and we'll tell you how it works."),
+    "faq": [
+        ("What does a talent manager do for a content creator?",
+         "A talent manager handles the business around the content: finding and negotiating brand partnerships, contracts and "
+         "usage rights, deadlines and payment, and the longer-term plan for what the creator is known for. At MANA that also "
+         "includes help with the content itself."),
+        ("How much does MANA take?",
+         "It depends on the creator and what we take on, and it's agreed in writing before you sign anything. We don't publish it."),
+        ("Who will I work with?",
+         "Shei (Sheik Anam Milfer), MANA's founder, manages every creator directly. See [about MANA](/about)."),
+        ("Do I have to be based in Australia?",
+         "No. MANA is based in Melbourne and works remotely, with brands in Australia and around the world."),
+        ("Which creators does MANA manage now?",
+         "Hugo Zbor, Kevin Chiang and Preston Young. See [our creators](/creators)."),
+        ("How do I apply?",
+         "Choose “I’m a creator looking for management” in the form below with your handle and a line about your content. "
+         "We reply to every application."),
     ],
 }
 

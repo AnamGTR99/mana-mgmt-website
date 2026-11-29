@@ -347,7 +347,7 @@ def home():
 <section id="process" style="padding-top:0"><div class="wrap">
 <div class="sec-head"><h2>{proc_h}</h2></div>
 <div class="steps">{steps}</div>
-<div class="join" style="margin-top:56px"><h3>{join_h}</h3><a class="btn btn-s" href="#contact" data-need="creator">Apply for management</a></div>
+<div class="join" style="margin-top:56px"><div><h3>{join_h}</h3><p>{join_p}</p></div><div class="cta" style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn btn-s" href="/management">How management works</a><a class="btn btn-s" href="#contact" data-need="creator">Apply for management</a></div></div>
 </div></section>
 
 <section id="faq" style="padding-top:0"><div class="wrap">
@@ -463,7 +463,7 @@ def plain(text):
 
 def page_titles():
     t = {"/": "Home", "/creators": C.CREATORS_PAGE["h1"], "/brands": C.BRANDS_PAGE["h1"], "/ugc-creators-australia": C.UGC_PAGE["h1"],
-         "/about": C.ABOUT_PAGE["h1"], "/contact": C.CONTACT_PAGE["h1"]}
+         "/about": C.ABOUT_PAGE["h1"], "/contact": C.CONTACT_PAGE["h1"], "/management": C.MANAGEMENT_PAGE["h1"]}
     for cr in C.CREATORS:
         t["/creators/" + cr["slug"]] = cr["name"]
     import glob as _g
@@ -480,13 +480,16 @@ def faq_block(items, title="Questions"):
     return html, ld
 
 
-def page_hero(trail, eyebrow, h1, lede, side=""):
+HERO_CTA = '<a class="btn btn-p" href="#contact">Get a media kit</a><a class="btn btn-s" href="#contact" data-need="brief">Send a brief</a>'
+
+
+def page_hero(trail, eyebrow, h1, lede, side="", cta=HERO_CTA):
     ch, cld = crumbs(trail)
     return """<section class="pg-hero"><div class="wrap">{ch}<div class="pg-grid">
 <div><span class="eyebrow">{eb}</span><h1>{h1}</h1><p class="lede">{lede}</p>
-<div class="cta"><a class="btn btn-p" href="#contact">Get a media kit</a><a class="btn btn-s" href="#contact" data-need="brief">Send a brief</a></div></div>
+<div class="cta">{cta}</div></div>
 {side}</div></div></section>
-""".format(ch=ch, eb=e(eyebrow), h1=e(h1), lede=e(lede), side=side), cld
+""".format(ch=ch, eb=e(eyebrow), h1=e(h1), lede=e(lede), side=side, cta=cta), cld
 
 
 def write_page(path, title, desc, body, graph, og="/assets/og/home.png", priority="0.8"):
@@ -594,6 +597,31 @@ def ugc_page():
     write_page("/ugc-creators-australia", d["title"], d["description"], body, [svc, cld, fld], og="/assets/og/ugc.png", priority="0.8")
 
 
+def management_page():
+    """For creators: hands-on talent management (29 Nov 2026, Anam via GROWTH). No commission figures, ever."""
+    d = C.MANAGEMENT_PAGE
+    hero, cld = page_hero([("Home", "/"), ("For creators", "/management")], d["eyebrow"], d["h1"], d["lede"],
+                          cta='<a class="btn btn-p" href="#contact" data-need="creator">Apply for management</a>'
+                              '<a class="btn btn-s" href="/creators">See our creators</a>')
+    get = "".join("<li>%s</li>" % e(x) for x in d["get"])
+    fit = "".join('<div class="st"><h3>%s</h3><p>%s</p></div>' % (e(t), e(b)) for t, b in d["fit"])
+    steps = "".join('<div class="st"><h3>%s</h3><p>%s</p></div>' % (e(t), e(b)) for t, b in d["steps"])
+    fq, fld = faq_block(d["faq"])
+    body = hero + """<section class="pg-sec" style="padding-top:0"><div class="wrap pg-two">
+<div><h2>{get_h}</h2><ul class="hl">{get}</ul></div>
+<div><h2>{fit_h}</h2><div class="steps nonum" style="grid-template-columns:minmax(0,1fr)">{fit}</div></div></div></section>
+<section class="pg-sec"><div class="wrap"><h2>How it starts</h2><div class="steps" style="margin-top:32px">{steps}</div></div></section>
+<section class="pg-sec"><div class="wrap"><div class="join"><div><h3>{pool_h}</h3><p>{pool_p}</p></div></div></div></section>
+{fq}""".format(get_h=e(d["get_h"]), get=get, fit_h=e(d["fit_h"]), fit=fit, steps=steps,
+               pool_h=e(d["pool_h"]), pool_p=md_links(d["pool_p"]), fq=fq) + contact_section(
+        "Apply for management", "Your handle and a line about your content. We reply to every application.")
+    body = body.replace('<option value="creator">', '<option value="creator" selected>')
+    svc = {"@type": "Service", "name": "Talent management for content creators", "serviceType": "Talent management",
+           "provider": {"@id": SITE + "/#org"}, "areaServed": ["Australia", "Worldwide"], "audience": {"@type": "Audience", "audienceType": "Content creators"},
+           "description": d["lede"]}
+    write_page("/management", d["title"], d["description"], body, [svc, cld, fld], priority="0.8")
+
+
 def about_page():
     d, f = C.ABOUT_PAGE, C.FOUNDER
     hero, cld = page_hero([("Home", "/"), ("About", "/about")], d["eyebrow"], d["h1"], d["lede"])
@@ -679,6 +707,7 @@ def build_pages():
     creators_page()
     brands_page()
     ugc_page()
+    management_page()
     about_page()
     contact_page()
     article_pages()
@@ -775,7 +804,7 @@ def llms():
     for w in C.WORK:
         lines.append("- %s, %s: %s (%s)" % (w["title"], w["who"], w["body"], ", ".join(w["chips"])))
     lines += ["", "## Pages", "- Creators: %s/creators" % SITE] + ["- %s: %s/creators/%s" % (c["name"], SITE, c["slug"]) for c in C.CREATORS] + [
-        "- For brands: %s/brands" % SITE, "- UGC creators in Australia: %s/ugc-creators-australia" % SITE, "- About: %s/about" % SITE,
+        "- For brands: %s/brands" % SITE, "- For creators, hands-on talent management: %s/management" % SITE, "- UGC creators in Australia: %s/ugc-creators-australia" % SITE, "- About: %s/about" % SITE,
         "- Contact: %s/contact" % SITE]
     f = C.FOUNDER
     lines += ["", "## MANA Creators (managed UGC programs)", "- " + C.SISTER_ORG["description"] + " " + C.SISTER_ORG["url"],
