@@ -120,8 +120,8 @@ HOME = {
     "proc_h": "How it works",
     "proc_sub": "One point of contact from first email to final post.",
     "join_h": "Creators: looking for real management?",
-    "join_p": ("We take on a few creators at a time and run everything around the content: partnerships, positioning, "
-               "contracts and payment. You keep creating."),
+    "join_p": ("Not just brand deals. We take on a few creators at a time and work on the whole career: positioning, "
+               "your audience, partnerships and new ways to earn. You keep creating."),
     "contact_h": "Get a media kit",
     "contact_sub": "We’ll reply with the media kit, usually within a day.",
 }
@@ -421,15 +421,23 @@ MANAGEMENT_PAGE = {
     # 29 Nov 2026 (Anam via GROWTH): mana-mgmt.com is the hands-on management side; manacreators.com is brands + the creator pool.
     # Commission is per creator and confidential (Anam, 28 Nov): never publish a % here.
     "title": "Talent management for content creators | MANA, Melbourne",
-    "description": ("Hands-on talent management for a few creators at a time: partnerships, positioning, contracts and payment, "
-                    "run by MANA in Melbourne. Apply for management."),
+    "description": ("Hands-on talent management for creators: positioning, understanding your audience, brand partnerships and "
+                    "new ways to earn beyond them. A few creators at a time, run by MANA in Melbourne. Apply for management."),
     "eyebrow": "For creators · Talent management",
-    "h1": "Hands-on management, for a few creators at a time.",
-    "lede": ("MANA manages a small number of creators properly. We find and run your partnerships, sharpen what you're known for, "
-             "and help you make videos that keep your style while being what good brands want to pay for. You keep creating; "
-             "we handle the rest."),
+    "h1": "Management for your whole career, not just your next brand deal.",
+    "lede": ("Brand deals are one part of it. MANA works with a few creators at a time on everything around the content: how "
+             "you're positioned, who your audience really is, and the ways your work can earn, from better-paid partnerships "
+             "to value you can offer your audience directly."),
+    "beyond_h": "More than brand deals",
+    "beyond": [("Positioning", "What you want to be known for, and how you frame it, so the right people and the right brands "
+                "find you, and pay more to work with you."),
+               ("Your audience", "Who actually watches, what they come to you for, and what they'd value from you next. "
+                "That's what everything else gets built on."),
+               ("Earning beyond brands", "Finding other ways to give your audience real value that also pays you, so your "
+                "income doesn't depend on whichever brand emails this month."),
+               ("Growing the career", "A plan for where your content goes next, and the steps to get there, reviewed as you grow.")],
     "get_h": "What management covers",
-    "get": ["Partnerships found, negotiated and run for you, from the first email to the final payment",
+    "get": ["Brand partnerships found, negotiated and run for you, from the first email to the final payment",
             "Positioning: what you're known for, and which brands fit it",
             "Help with the content itself, so a paid video still looks and sounds like you",
             "Contracts, usage rights, exclusivity and dates, all agreed in writing before anything is filmed",
@@ -448,9 +456,12 @@ MANAGEMENT_PAGE = {
                "you better, say so in the form and we'll tell you how it works."),
     "faq": [
         ("What does a talent manager do for a content creator?",
-         "A talent manager handles the business around the content: finding and negotiating brand partnerships, contracts and "
-         "usage rights, deadlines and payment, and the longer-term plan for what the creator is known for. At MANA that also "
-         "includes help with the content itself."),
+         "A talent manager handles the business around the content: brand partnerships, contracts, usage rights and payment. "
+         "At MANA it goes further: positioning, understanding your audience, finding ways to earn beyond brand deals, and "
+         "help with the content itself."),
+        ("Is MANA only about brand deals?",
+         "No. Brand deals are one part. We also work on how you're positioned, what your audience values, and other ways your "
+         "content can earn, so your career doesn't rest on brand budgets alone."),
         ("How much does MANA take?",
          "It depends on the creator and what we take on, and it's agreed in writing before you sign anything. We don't publish it."),
         ("Who will I work with?",

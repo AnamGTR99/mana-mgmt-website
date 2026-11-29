@@ -604,15 +604,17 @@ def management_page():
                           cta='<a class="btn btn-p" href="#contact" data-need="creator">Apply for management</a>'
                               '<a class="btn btn-s" href="/creators">See our creators</a>')
     get = "".join("<li>%s</li>" % e(x) for x in d["get"])
+    beyond = "".join('<div class="st"><h3>%s</h3><p>%s</p></div>' % (e(x), e(y)) for x, y in d["beyond"])
     fit = "".join('<div class="st"><h3>%s</h3><p>%s</p></div>' % (e(t), e(b)) for t, b in d["fit"])
     steps = "".join('<div class="st"><h3>%s</h3><p>%s</p></div>' % (e(t), e(b)) for t, b in d["steps"])
     fq, fld = faq_block(d["faq"])
-    body = hero + """<section class="pg-sec" style="padding-top:0"><div class="wrap pg-two">
+    body = hero + """<section class="pg-sec" style="padding-top:0"><div class="wrap"><h2>{beyond_h}</h2><div class="steps nonum" style="margin-top:32px">{beyond}</div></div></section>
+<section class="pg-sec"><div class="wrap pg-two">
 <div><h2>{get_h}</h2><ul class="hl">{get}</ul></div>
 <div><h2>{fit_h}</h2><div class="steps nonum" style="grid-template-columns:minmax(0,1fr)">{fit}</div></div></div></section>
 <section class="pg-sec"><div class="wrap"><h2>How it starts</h2><div class="steps" style="margin-top:32px">{steps}</div></div></section>
 <section class="pg-sec"><div class="wrap"><div class="join"><div><h3>{pool_h}</h3><p>{pool_p}</p></div></div></div></section>
-{fq}""".format(get_h=e(d["get_h"]), get=get, fit_h=e(d["fit_h"]), fit=fit, steps=steps,
+{fq}""".format(beyond_h=e(d["beyond_h"]), beyond=beyond, get_h=e(d["get_h"]), get=get, fit_h=e(d["fit_h"]), fit=fit, steps=steps,
                pool_h=e(d["pool_h"]), pool_p=md_links(d["pool_p"]), fq=fq) + contact_section(
         "Apply for management", "Your handle and a line about your content. We reply to every application.")
     body = body.replace('<option value="creator">', '<option value="creator" selected>')
