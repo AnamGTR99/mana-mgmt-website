@@ -1,0 +1,86 @@
+{
+  "slug": "choose-a-creator-by-reach-not-follower-count",
+  "kind": "journal",
+  "title": "Choose a creator by reach, not follower count | MANA",
+  "description": "Why follower count is a weak way to pick a creator, which reach numbers to ask for instead, and a worked example with dated Instagram insights from MANA's roster.",
+  "h1": "How to choose a creator by reach, not follower count",
+  "eyebrow": "For brands",
+  "lede": "Choose a creator on the reach their posts actually get: average views per post, how much of that reach goes to people who do not follow them, and who those people are. Follower count only tells you how many accounts once tapped follow, which is not the same as how many people will watch the video you are paying for.",
+  "date": "2026-12-13",
+  "sections": [
+    {
+      "h2": "Why does follower count tell you so little?",
+      "body": [
+        "Reels and short-form feeds rank a post by how people respond to it, not by how many followers the account has. A post from a small account that holds attention gets pushed to people who have never heard of the creator. A post from a large account that does not hold attention stalls.",
+        "That makes follower count a record of the past. It tells you how an account grew over years. It does not tell you what this month's posts did, and it is the one number that is easiest to inflate. Two creators with the same follower count can be an order of magnitude apart on views per post.",
+        "Reach also answers the question a marketer actually has: how many people will see this, and are they the people we sell to."
+      ]
+    },
+    {
+      "h2": "What does the gap between followers and reach look like?",
+      "body": [
+        "Two examples from the MANA roster, both from the creators' own Instagram insights, both organic with no paid boost.",
+        "[Kevin Chiang](/creators/kevin-chiang) has about 14K followers. Over a 30-day window in June 2026 his account recorded 928K+ views, 40K average reel views, 359K unique viewers and 92% non-follower reach (source: Instagram insights, 30-day window, June 2026). The follower number is roughly one fortieth of the monthly view number.",
+        "Preston Young has about 23K followers. Over a 90-day window from June to September 2026 his account recorded 1.86M views, 81K average reel views, 1.09M unique viewers and 86.6% non-follower reach, with six reels past 750K views in the preceding twelve months (source: Instagram insights, 90-day window, June to September 2026).",
+        "If you had sorted either of those accounts by follower count against a list of larger creators, you would have put them near the bottom."
+      ]
+    },
+    {
+      "h2": "What is non-follower reach, and why does it matter most?",
+      "body": [
+        "Non-follower reach is the share of accounts reached who do not already follow the creator. It is the closest thing short-form gives you to a cold audience number.",
+        "If most of a creator's reach is their own followers, a campaign post mostly talks to people who have already been told about you several times. If most of the reach is non-followers, the same post works like distribution: new people, selected by the platform because the content held them.",
+        "Ask for it as a percentage, with the window and the date it was pulled. A figure with no window behind it is not a figure."
+      ]
+    },
+    {
+      "h2": "Does reach turn into anything a brand can count?",
+      "body": [
+        "Sometimes, and it is worth checking what happened the last time. One organic reel for a design software brand, made by a creator on this roster, reached 490K+ views with 29K saves and 12K comments, and the brand recorded 100+ paid sign-ups from it, with no boost and no whitelisting. A separate reel listing tools for architecture students did 161K views and 11K saves, and brought 25 sign-ups to a mobile app.",
+        "Saves and shares are the useful signals in that data. A save means someone intends to come back to the thing you sell. A share means they sent it to a person who was never in the audience at all. Both show up in reach, and neither shows up in follower count."
+      ]
+    },
+    {
+      "h2": "What to ask for before you book",
+      "body": [
+        "Send this list with your first email and compare creators on the answers, not on the follower column."
+      ],
+      "bullets": [
+        "Average views per post over a stated window, not the best post ever",
+        "Total views and unique viewers for the last 30 or 90 days, with the date the screenshot was taken",
+        "Non-follower reach as a percentage, for the same window",
+        "Saves, shares and comments, so you can see intent rather than just scroll-past",
+        "Audience age, gender and top markets and cities, checked against where you actually ship",
+        "Whether the numbers are organic or included paid promotion",
+        "A past post in the same format you are briefing, so you are comparing like with like"
+      ]
+    },
+    {
+      "h2": "How do you compare creators fairly once you have the numbers?",
+      "body": [
+        "Normalise the window first. A 90-day total next to a 30-day total is not a comparison, so divide both down to views per post and non-follower reach, then look at the audience split.",
+        "Then weigh fit. A creator with a smaller audience that is 88% in your buyer's age range beats a larger audience that is mostly in markets you do not serve. Reach in the wrong country is just a nice-looking number.",
+        "MANA sends audience data this way as a matter of course: media kits with the window, the date and whether the figures are organic. If you want to [work with Australian content creators](/brands), ask for the kit and judge the roster on those numbers. Once a creator is picked, the next decision is [what to put in writing before anything is filmed](/journal/how-to-brief-a-creator)."
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Is a creator with more followers always worth more?",
+      "No. Short-form feeds distribute by response, not by follower count, so a creator with 14K followers can record 928K+ views in a month while a larger account records far fewer (source: Instagram insights, 30-day window, June 2026). Price and value should follow the reach a creator can show, the fit of their audience and the usage you need, not the number next to their name."
+    ],
+    [
+      "What counts as good non-follower reach?",
+      "There is no universal benchmark, but the figure tells you whether a post reaches new people or recycles the same ones. For reference, two creators on the MANA roster recorded 92% non-follower reach over 30 days in June 2026 and 86.6% over 90 days from June to September 2026, both from their own Instagram insights. Ask every creator for the same number over the same window and compare those."
+    ],
+    [
+      "What should a media kit contain so I can judge reach?",
+      "Average views per post, total views and unique viewers for a stated window, non-follower reach, saves and shares, audience age, gender and top markets, and a note on whether the numbers are organic. Each figure needs the window and the date it was pulled. If a kit shows only follower count and a list of past brands, ask for the insights behind it."
+    ]
+  ],
+  "related": [
+    "/brands",
+    "/creators",
+    "/ugc-creators-australia"
+  ]
+}
