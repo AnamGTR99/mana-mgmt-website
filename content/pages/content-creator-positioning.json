@@ -1,0 +1,82 @@
+{
+  "slug": "content-creator-positioning",
+  "kind": "journal",
+  "title": "Content creator positioning: what to be known for | MANA",
+  "description": "How to decide what you want to be known for: framing, one lane vs range, how audiences and brands read it, and a worked example with real audience data.",
+  "h1": "Content creator positioning: how to decide what you want to be known for",
+  "eyebrow": "For creators",
+  "lede": "Content creator positioning is the sentence a stranger could use to describe your account after watching three posts: a subject, an audience, and a reason to watch the next one. Decide it on purpose, because if you don't, the algorithm and whoever emails you first will decide it for you.",
+  "date": "2026-12-20",
+  "sections": [
+    {
+      "h2": "What does content creator positioning actually mean?",
+      "body": [
+        "Positioning is not your bio, your colour grade or your niche hashtag. It is the answer to three questions a viewer settles in a few seconds: what is this about, who is it for, and what do I get if I stay. Everything else is production.",
+        "The quickest test is subtraction. Name the post you would never make, even if it would do well. If nothing comes to mind, you have range but no position, and your audience has no reason to expect anything in particular from you."
+      ]
+    },
+    {
+      "h2": "One lane or range: which should you choose?",
+      "body": [
+        "Start with one lane, then add range inside it. A lane is a subject and an audience. Range is format, length and tone. Changing format rarely costs you anything; changing audience costs you the audience you already built, because the people who followed you for one thing are now being served another.",
+        "A common way it goes wrong: a creator runs three lanes at once to keep options open, and ends up with an account no one can describe, including them. Pillars are the safer version of range. Pick one audience, then build three or four recurring pillars for those same people, so a viewer can be surprised by the post without being surprised by the account."
+      ]
+    },
+    {
+      "h2": "How do audiences and brands read your positioning?",
+      "body": [
+        "Audiences read it in saves and shares, not likes. A save means someone filed your post to use later, which only happens when they know what you are for. A share means they could explain you to a friend in one line. Those two numbers tell you whether your lane is landing long before follower count does.",
+        "Brands read it as a different question: can a marketer explain you to someone who has never seen your account, in one sentence, in a meeting. If your lane names itself, your media kit does half the work and the brief arrives already pointed at the right subject. If it doesn't, the pitch collapses into \"good content, big audience\", which is the pitch everyone else is making. It also decides who comes to you: a clear lane is why brands searching for a category find the same few names, which is the pattern behind [how brands work with architecture and design creators](/journal/architecture-and-design-influencers-australia)."
+      ]
+    },
+    {
+      "h2": "A worked example: one narrow lane, wide reach",
+      "body": [
+        "Kevin Chiang's lane is architecture and design, made for students, young architects and creatives. It is narrow on subject and deliberately open on format: software walkthroughs, model-making, studio days.",
+        "His Instagram insights for the 30 days to June 2026 show 928K+ monthly views, 40K average reel views, 359K unique viewers and 92% non-follower reach, all organic, against 14K followers. The audience sorts itself: 88% are aged 18 to 34, the people the lane is aimed at. Saves ran to 34.7K in that window, which is the positioning signal, not the vanity one.",
+        "The lane also does the commercial work. One organic reel for a design software brand reached 490K+ views and 29K saves, and led to 100+ paid sign-ups with no boost and no whitelisting. A separate reel on tools for architecture students did 161K views and 11K saves, and brought 25 sign-ups to a mobile app. Narrow subject, specific audience, 45+ brand partnerships across design, tech and lifestyle. You can see the rest of [Kevin Chiang's work and audience data](/creators/kevin-chiang) on his page."
+      ]
+    },
+    {
+      "h2": "Checklist: deciding what you want to be known for",
+      "body": [
+        "Work through this before you change anything about how you film."
+      ],
+      "bullets": [
+        "Write your lane as one sentence: subject, who it is for, what they get.",
+        "Open your insights and list the five posts with the highest saves. Is there one subject under them?",
+        "Name the post you would never make, so the edges of the lane are real.",
+        "Check the audience you actually reach by age, gender and city, not the one you imagine.",
+        "Set three or four pillars inside the lane, and make sure each one serves the same viewer.",
+        "Say out loud how a marketer would describe you to their boss. If it takes two sentences, it is still too broad.",
+        "Give the lane 90 days of posting before you judge it, then review the same numbers again."
+      ]
+    },
+    {
+      "h2": "When does positioning stop being a solo decision?",
+      "body": [
+        "Positioning is the first thing MANA works on with a creator, because every later decision depends on it: which brands are worth a reply, which category exclusivity you can afford to sign, and which other ways the work can earn. It is hard to judge your own account from inside it, and the cost of a wrong lane is a year of content aimed at people who were never going to stay.",
+        "If you have an audience that already watches and you are not sure what you are building, that is the conversation to have. Read [how MANA manages a creator's whole career](/management) and apply there."
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Does a narrow lane limit how big I can get?",
+      "No. Reach comes from non-follower delivery, and that depends on a post being clearly for someone. Kevin Chiang's architecture and design lane produced 928K+ monthly views at 92% non-follower reach in the 30 days to June 2026, from 14K followers. The lane is what tells the platform who to show it to."
+    ],
+    [
+      "How do I know if my current positioning is working?",
+      "Look at saves and shares over your last ten posts, and at whether the high performers share one subject. If they do, you have a lane. If they are scattered across unrelated topics, your reach is coming from individual posts rather than from an account people follow on purpose."
+    ],
+    [
+      "Can I change what I'm known for later?",
+      "Yes, but change the format first and the subject slowly. Keep the same audience and move the topic gradually, so the people who already watch come with you. A hard switch to a different audience usually means starting the reach back at zero."
+    ]
+  ],
+  "related": [
+    "/management",
+    "/creators/kevin-chiang",
+    "/journal/architecture-and-design-influencers-australia"
+  ]
+}
